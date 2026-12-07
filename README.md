@@ -1,49 +1,60 @@
-Sam Tech | Phishing Awareness Lab
+ 
+# 🛡️ Sam Tech | سام تك
+## Phishing Awareness & Analysis Lab
 
-About the Project
+### 📖 About the Project
+A free educational cybersecurity project designed to develop practical skills in phishing awareness, social engineering, network traffic analysis, and cyber defense.
 
-An educational cybersecurity project focused on phishing awareness, network traffic analysis, threat detection, and prevention.
+مشروع تعليمي مجاني من سام تك لتطوير المهارات العملية في الأمن السيبراني والتوعية بالتصيد الاحتيالي.
 
-Tools
+## 🎯 Learning Objectives
+
+- Phishing Fundamentals
+- Social Engineering
+- Kali Linux
+- Apache2 Web Server
+- HTTP Traffic Analysis
+- Wireshark
+- Apache Access Logs
+- User-Agent Analysis
+- Phishing Detection and Prevention
+
+## 🛠️ Tools & Technologies
 
 - Kali Linux
-- Apache Web Server
+- Apache2
 - Wireshark
-- cURL
-- HTML & CSS
-- Tailscale
+- VirtualBox
+- Windows
+- HTTP Protocol
 
-Learning Roadmap
+## 📥 Download Educational Guide
 
-- [ ] Lesson 01 — Phishing Fundamentals
-- [ ] Lesson 02 — Social Engineering
-- [ ] Lesson 03 — Suspicious URL Analysis
-- [ ] Lesson 04 — Phishing Page Analysis
-- [ ] Lesson 05 — HTTP & HTTPS
-- [ ] Lesson 06 — Wireshark Analysis
-- [ ] Lesson 07 — Apache Log Analysis
-- [ ] Lesson 08 — Phishing Email Analysis
-- [ ] Lesson 09 — Indicators of Compromise
-- [ ] Lesson 10 — Security Awareness Simulation
-- [ ] Lesson 11 — Mobile Security
-- [ ] Lesson 12 — Detection & Prevention
-- [ ] Lesson 13 — Practical Assessment
-- [ ] Lesson 14 — Final Security Report
+[Download PDF](./SamTech_Phishing_Awareness.pdf)
 
-Ethical Use
+## ⚠️ Ethical Use
 
-All practical exercises are conducted in authorized educational environments using synthetic test data.
+This project is intended strictly for educational purposes, cybersecurity awareness, and authorized laboratory environments.
 
-Project Status
+هذا المشروع مخصص للأغراض التعليمية والتوعية الأمنية والتطبيق داخل البيئات المصرح بها فقط.
 
-🟡 In Progress — Daily Learning
+## 📚 Sam Tech Educational Projects
 
-Contact
+Explore more free networking and cybersecurity projects:
 
-Email: samtech3411@gmail.com
+[Sam Tech GitHub](https://github.com/samtech-Network)
 
-Sam Tech | سام تك
+## 📞 Contact Us
 
-Cybersecurity • Networking • Technology
+- WhatsApp: [Contact Sam Tech](https://wa.me/966540405316)
+- Email: samtech3411@gmail.com
+
+---
+
+**Sam Tech | سام تك**
+
+Technology • Networking • Cybersecurity • Training
+
+التقنية • الشبكات • الأمن السيبراني • التدريب
 
 © 2026 Sam Tech
